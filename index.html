@@ -1,0 +1,232 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILLORA - Home</title>
+
+    <style>
+        /* GENERAL */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf3fd;
+            color: #0b2a5b;
+        }
+
+        /* HEADER */
+        header {
+            background: #0b3d91;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 6%;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+            header h2 {
+                font-size: 26px;
+            }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+            nav a:hover {
+                color: #a9d1ff;
+            }
+
+        /* BUTTONS */
+        button {
+            background: #1e66d0;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 12px 25px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+            button:hover {
+                background: #0b3d91;
+            }
+
+        /* HOME */
+        .home-page {
+            padding: 40px 6%;
+        }
+
+        .hero {
+            background: #0b3d91;
+            color: white;
+            padding: 75px 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+            .hero h1 {
+                font-size: 38px;
+                margin-bottom: 20px;
+            }
+
+            .hero p {
+                font-size: 18px;
+                line-height: 1.7;
+                margin-bottom: 25px;
+            }
+
+            .hero button {
+                background: white;
+                color: #0b3d91;
+            }
+
+        .courses-section {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+            .courses-section h2 {
+                font-size: 28px;
+                margin-bottom: 30px;
+            }
+
+        .course-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .course-card {
+            background: white;
+            width: 280px;
+            padding: 30px 22px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+            .course-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .course-card h3 {
+                color: #0b3d91;
+                margin-bottom: 15px;
+            }
+
+            .course-card p {
+                line-height: 1.6;
+                margin-bottom: 20px;
+            }
+
+        /* FOOTER */
+        footer {
+            background: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .course-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">NEMORA</h2>
+        <nav>
+            <ul>
+               
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="coursedetails.html">Details Courses</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-buttons">
+            <a href="login.html">Login</a>
+            <a href="register.html"><button>Sign up</button></a>
+        </div>
+    </header>
+
+    <main class="home-page">
+
+        <section class="hero">
+            <h1>Learn Today, Lead Tomorrow</h1>
+            <p>
+                Discover new skills and build your future with SKILLORA online courses.
+            </p>
+            <a href="courses.html"><button>Explore Courses</button></a>
+        </section>
+
+        <section class="courses-section">
+            <h2>Popular Courses</h2>
+
+            <div class="course-container">
+
+                <div class="course-card">
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS and build amazing websites.</p>
+                    <a href="details.html"><button>Learn More</button></a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Graphic Design</h3>
+                    <p>Discover creativity and professional design skills.</p>
+                    <a href="details.html"><button>Learn More</button></a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Programming</h3>
+                    <p>Start your programming journey with us.</p>
+                    <a href="details.html"><button>Learn More</button></a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SKILLORA. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

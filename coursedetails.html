@@ -1,0 +1,383 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEMORA</title>
+
+    <style>
+
+        /* General Style */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fb;
+            color: #222;
+        }
+
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            color: #0b3d91;
+            font-size: 28px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+            .nav-links a {
+                text-decoration: none;
+                color: #0b3d91;
+                font-weight: bold;
+            }
+
+                .nav-links a:hover {
+                    color: #0b3d91;
+                }
+
+
+        /* Details Container */
+        .details-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 25px;
+        }
+
+
+        /* Details Header */
+        .details-header {
+            background: linear-gradient(135deg, #1e66d0, #0b2a5b);
+            color: white;
+            padding: 50px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        .category {
+            display: inline-block;
+            background-color: rgba(255,255,255,0.2);
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .details-header h1 {
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .details-header p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+
+        /* Course Information */
+        .course-box {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .info-item {
+            text-align: center;
+        }
+
+            .info-item h3 {
+                color: #0b3d91;
+                margin-bottom: 10px;
+            }
+
+            .info-item p {
+                color: #666;
+            }
+
+
+        /* Description and Learning Section */
+        .course-description,
+        .learning-section,
+        .course-content-section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .details-container h2 {
+            color: #1e66d0;
+            margin-bottom: 20px;
+        }
+
+        .course-description p {
+            line-height: 1.8;
+            color: #666;
+        }
+
+
+        /* Learning List */
+        .learning-section ul {
+            list-style: none;
+        }
+
+        .learning-section li {
+            padding: 12px 0;
+            color: #555;
+            border-bottom: 1px solid #eee;
+        }
+
+            .learning-section li::before {
+                content: "✓";
+                color: #4f46e5;
+                font-weight: bold;
+                margin-right: 12px;
+            }
+
+
+        /* Lessons */
+        .lesson {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 18px;
+            margin-bottom: 12px;
+            background-color: #f5f7fb;
+            border-radius: 8px;
+        }
+
+            .lesson span {
+                background-color: #4f46e5;
+                color: white;
+                padding: 10px 15px;
+                border-radius: 7px;
+                font-weight: bold;
+            }
+
+            .lesson p {
+                color: #444;
+            }
+
+
+        /* Back Button */
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #4f46e5;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            font-weight: bold;
+        }
+
+            .back-btn:hover {
+                background-color: #3730a3;
+            }
+
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #24215e;
+            color: white;
+        }
+
+
+        /* Responsive */
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .details-header {
+                padding: 30px;
+            }
+
+                .details-header h1 {
+                    font-size: 28px;
+                }
+
+            .course-box {
+                flex-direction: column;
+                gap: 25px;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <h2 class="logo">NEMORA</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="courses.html">Courses</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- Course Details -->
+    <section class="details-container">
+
+        <!-- Course Header -->
+        <div class="details-header">
+
+            <span class="category">Programming Course</span>
+
+            <h1>Web Development</h1>
+
+            <p>
+                Learn how to create modern and responsive websites
+                using HTML and CSS.
+            </p>
+
+        </div>
+
+
+        <!-- Course Information -->
+        <div class="course-box">
+
+            <div class="info-item">
+                <h3>Duration</h3>
+                <p>6 Weeks</p>
+            </div>
+
+            <div class="info-item">
+                <h3>Level</h3>
+                <p>Beginner</p>
+            </div>
+
+            <div class="info-item">
+                <h3>Lessons</h3>
+                <p>12 Lessons</p>
+            </div>
+
+            <div class="info-item">
+                <h3>Language</h3>
+                <p>English</p>
+            </div>
+
+        </div>
+
+
+        <!-- Course Description -->
+        <div class="course-content-section course-description">
+
+            <h2>About This Course</h2>
+
+            <p>
+                This course introduces students to web development.
+                You will learn how to create web pages using HTML
+                and style them using CSS. By the end of this course,
+                you will be able to design your own website.
+            </p>
+
+        </div>
+
+
+        <!-- What You Will Learn -->
+        <div class="course-content-section learning-section">
+
+            <h2>What You Will Learn</h2>
+
+            <ul>
+                <li>Understand HTML structure.</li>
+                <li>Create web pages using HTML.</li>
+                <li>Style websites using CSS.</li>
+                <li>Use colors, fonts and layouts.</li>
+                <li>Create responsive website designs.</li>
+            </ul>
+
+        </div>
+
+
+        <!-- Course Content -->
+        <div class="course-content-section">
+
+            <h2>Course Content</h2>
+
+            <div class="lesson">
+                <span>01</span>
+                <p>Introduction to HTML</p>
+            </div>
+
+            <div class="lesson">
+                <span>02</span>
+                <p>HTML Elements and Tags</p>
+            </div>
+
+            <div class="lesson">
+                <span>03</span>
+                <p>Introduction to CSS</p>
+            </div>
+
+            <div class="lesson">
+                <span>04</span>
+                <p>Colors, Fonts and Styling</p>
+            </div>
+
+            <div class="lesson">
+                <span>05</span>
+                <p>Website Layout and Flexbox</p>
+            </div>
+
+            <div class="lesson">
+                <span>06</span>
+                <p>Responsive Web Design</p>
+            </div>
+
+        </div>
+
+
+        <!-- Back Button -->
+        <a href="courses.html" class="back-btn">
+            Back to Courses
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 NEMORA. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
+

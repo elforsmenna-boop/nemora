@@ -1,0 +1,300 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILLORA - My Profile</title>
+
+    <!-- Basic styles (fallback) - style.css below overrides them if it exists -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f8fd;
+            color: #0b2a5b;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #0b3d91;
+            color: white;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+            nav a:hover {
+                color: #eaf3fd;
+                text-decoration: underline;
+            }
+
+        button {
+            background: #1e66d0;
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background: #0b3d91;
+            }
+
+        header button {
+            background: white;
+            color: #0b3d91;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0b3d91;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* PROFILE PAGE */
+        .profile-page {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* PROFILE HEADER */
+        .profile-header {
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid #eaf3fd;
+        }
+
+            .profile-header img {
+                width: 140px;
+                height: 140px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 5px solid #eaf3fd;
+                margin-bottom: 15px;
+            }
+
+            .profile-header h1 {
+                color: #0b3d91;
+                margin-bottom: 8px;
+            }
+
+            .profile-header p {
+                color: #66809e;
+                margin-bottom: 12px;
+            }
+
+        .student-status {
+            display: inline-block;
+            background: #eaf3fd;
+            color: #0b3d91;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* PROFILE STATISTICS */
+        .profile-stats {
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: #eaf3fd;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            flex: 1;
+            min-width: 150px;
+        }
+
+            .stat-box h2 {
+                color: #1e66d0;
+                font-size: 28px;
+                margin-bottom: 8px;
+            }
+
+            .stat-box p {
+                color: #0b2a5b;
+                font-size: 14px;
+            }
+
+        /* PERSONAL INFORMATION */
+        .profile-details {
+            padding: 25px 0;
+            border-top: 2px solid #eaf3fd;
+        }
+
+            .profile-details h2,
+            .my-courses h2 {
+                color: #0b3d91;
+                margin-bottom: 20px;
+            }
+
+            .profile-details p {
+                padding: 12px;
+                margin-bottom: 10px;
+                background: #f4f8fd;
+                border-radius: 8px;
+                color: #0b2a5b;
+            }
+
+        /* MY COURSES */
+        .my-courses {
+            padding: 25px 0;
+            border-top: 2px solid #eaf3fd;
+        }
+
+        .profile-course {
+            background: #f4f8fd;
+            padding: 18px;
+            border-left: 5px solid #1e66d0;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+            .profile-course h3 {
+                color: #0b3d91;
+                margin-bottom: 8px;
+            }
+
+            .profile-course p {
+                color: #66809e;
+            }
+
+        /* PROFILE BUTTON */
+        .profile-actions {
+            text-align: center;
+            padding-top: 15px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .profile-page {
+                margin: 20px;
+                padding: 10px;
+            }
+
+            .profile-card {
+                padding: 18px;
+            }
+
+            .profile-stats {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2 class="logo">NEMORA</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="coursedetails.html">Details Courses</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li><a href="about.html">About</a></li>
+                
+            </ul>
+        </nav>
+
+        <a href="logout.html"><button>Logout</button></a>
+    </header>
+
+    <main class="profile-page">
+        <section class="profile-card">
+
+            <div class="profile-header">
+                <img src="https://placehold.co/150x150/1e66d0/ffffff?text=Student" alt="Student Profile Picture">
+                <h1>Sarah Ahmed</h1>
+                <p>SKILLORA Student</p>
+                <span class="student-status">Active Student</span>
+            </div>
+
+            <div class="profile-stats">
+                <div class="stat-box">
+                    <h2>05</h2>
+                    <p>Enrolled Courses</p>
+                </div>
+                <div class="stat-box">
+                    <h2>03</h2>
+                    <p>Completed Courses</p>
+                </div>
+                <div class="stat-box">
+                    <h2>02</h2>
+                    <p>In Progress</p>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <h2>Personal Information</h2>
+                <p><strong>Full Name:</strong> Sarah Ahmed</p>
+                <p><strong>Email:</strong> sarah@email.com</p>
+                <p><strong>Phone:</strong> 01000000000</p>
+                <p><strong>Country:</strong> Egypt</p>
+            </div>
+
+            <div class="my-courses">
+                <h2>My Courses</h2>
+                <div class="profile-course">
+                    <h3>Web Development</h3>
+                    <p>Progress: 75%</p>
+                </div>
+                <div class="profile-course">
+                    <h3>Graphic Design</h3>
+                    <p>Progress: 50%</p>
+                </div>
+            </div>
+
+            <div class="profile-actions">
+                <button>Edit Profile</button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SKILLORA. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILLORA - Login</title>
+
+    <style>
+        /* GENERAL */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf3fd;
+            color: #0b2a5b;
+        }
+
+        /* HEADER */
+        header {
+            background: #0b3d91;
+            color: white;
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            header h2 {
+                font-size: 26px;
+            }
+
+            header a {
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+                header a:hover {
+                    color: #a9d1ff;
+                }
+
+        /* LOGIN SECTION */
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            min-height: 75vh;
+        }
+
+        .login-box {
+            background: white;
+            width: 420px;
+            padding: 40px 35px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+            .login-box h1 {
+                text-align: center;
+                color: #0b3d91;
+                margin-bottom: 12px;
+            }
+
+        .description {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /* FORM */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+            .form-group label {
+                display: block;
+                margin-bottom: 8px;
+                font-weight: bold;
+            }
+
+            .form-group input {
+                width: 100%;
+                padding: 13px;
+                border: 1px solid #ccc;
+                border-radius: 7px;
+                font-size: 15px;
+            }
+
+                .form-group input:focus {
+                    outline: none;
+                    border-color: #1e66d0;
+                }
+
+        /* FORM OPTIONS */
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            margin-bottom: 25px;
+            gap: 10px;
+        }
+
+        .remember {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .form-options a {
+            color: #1e66d0;
+            text-decoration: none;
+        }
+
+        /* BUTTON */
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #1e66d0;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background: #0b3d91;
+            }
+
+        /* REGISTER LINK */
+        .register-link {
+            text-align: center;
+            margin-top: 25px;
+            color: #555;
+        }
+
+            .register-link a {
+                color: #1e66d0;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+        /* FOOTER */
+        footer {
+            background: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 500px) {
+            .login-box {
+                width: 100%;
+                padding: 30px 20px;
+            }
+
+            .form-options {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>NEMORA</h2>
+        <a href="index.html">Home</a>
+
+    </header>
+
+    <main class="login-container">
+
+        <div class="login-box">
+
+            <h1>Welcome Back!</h1>
+
+            <p class="description">
+                Login to continue your learning journey.
+            </p>
+
+            <form>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password"
+                           placeholder="Enter your password" required>
+                </div>
+
+                <div class="form-options">
+
+                    <div class="remember">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember Me</label>
+                    </div>
+
+                    <a href="forgetpassword.html">Forgot Password?</a>
+
+                </div>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <div class="register-link">
+                <p>
+                    Don't have an account?
+                    <a href="sign in.html">Register Now</a>
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SKILLORA. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

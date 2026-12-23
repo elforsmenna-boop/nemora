@@ -1,0 +1,294 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - SKILLORA</title>
+
+    <style>
+        .logo {
+            color: white;
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #eaf3fd;
+            color: #0b2a5b;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HEADER */
+        header {
+            background: #0b3d91;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            list-style: none;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+            header a:hover {
+                color: #a9d1ff;
+            }
+
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        header button {
+            background: white;
+            color: #0b3d91;
+            border: none;
+            border-radius: 10px;
+            padding: 14px 32px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+            header button:hover {
+                background: #eaf3fd;
+            }
+
+        /* BUTTONS (inside the page) */
+        .hero button {
+            background: #1e66d0;
+            color: white;
+            border: none;
+            border-radius: 999px;
+            padding: 10px 24px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+            .hero button:hover {
+                background: #0b3d91;
+            }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 32px;
+            padding: 40px 10%;
+        }
+
+        .hero-text {
+            flex: 1 1 320px;
+        }
+
+            .hero-text h1 {
+                margin: 8px 0 12px;
+            }
+
+            .hero-text q,
+            .hero-text p {
+                display: block;
+                margin-bottom: 12px;
+            }
+
+        .hero img {
+            flex: 1 1 320px;
+            max-width: 480px;
+            width: 100%;
+        }
+
+        /* STATS */
+        #stats {
+            padding: 40px 6%;
+            text-align: center;
+        }
+
+            #stats h2 {
+                margin-bottom: 16px;
+            }
+
+        .stats-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+            .stats-row div {
+                flex: 1 1 160px;
+                background: white;
+                border: 2px solid #4a90e2;
+                border-radius: 12px;
+                padding: 20px;
+            }
+
+            .stats-row h3 {
+                color: #1e66d0;
+                font-size: 2rem;
+            }
+
+        /* ABOUT / MISSION / MOTIVATION */
+        .info-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 20px 6%;
+        }
+
+            .info-row section {
+                flex: 1 1 280px;
+                background: white;
+                border: 2px solid #4a90e2;
+                border-radius: 12px;
+                padding: 20px;
+            }
+
+            .info-row h2 {
+                color: #1e66d0;
+                margin-bottom: 10px;
+            }
+
+            .info-row p,
+            .info-row ul {
+                margin-bottom: 10px;
+            }
+
+            .info-row ul {
+                padding-left: 20px;
+            }
+
+        /* FOOTER */
+        footer {
+            background: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+            footer a {
+                color: #cfe3fb;
+            }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 20px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">NEMORA</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="coursedetails.html">Details Courses</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+               
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-buttons">
+            <a href="login.html">Login</a>
+            <a href="register.html"><button>Sign up</button></a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <p>Best way to improve your position</p>
+            <h1>You can learn from anywhere</h1>
+            <q>Don't just dream about your future. Learn how to build it</q>
+            <p>Your journey to knowledge starts here</p>
+            <a href="courses.html"><button>Get Started</button></a>
+            <a href="#about-us"><button>Learn More</button></a>
+        </div>
+        <img src="e-learning-isometric-concept_1284-16835.avif" alt="learning" />
+    </section>
+
+    <section id="stats">
+        <h2>Our Numbers</h2>
+        <div class="stats-row">
+            <div>
+                <h3>250+</h3>
+                <p>Online Courses</p>
+            </div>
+            <div>
+                <h3>480K+</h3>
+                <p>Students</p>
+            </div>
+            <div>
+                <h3>1M+</h3>
+                <p>Visitors</p>
+            </div>
+            <div>
+                <h3>150+</h3>
+                <p>Expert Instructors</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="info-row">
+        <section id="about-us">
+            <h2>About Us</h2>
+            <p>SKILLORA is an online learning platform that helps students learn new skills from anywhere.</p>
+            <p>We offer courses in many fields, taught by experienced instructors, and you can learn at your own pace on any device.</p>
+        </section>
+
+        <section id="our-mission">
+            <h2>Our Mission</h2>
+            <p>Our mission is to make quality education simple and available for everyone.</p>
+            <ul>
+                <li>Offer clear and practical courses</li>
+                <li>Support learners step by step</li>
+                <li>Help you build skills for your future career</li>
+            </ul>
+        </section>
+
+        <section id="motivation">
+            <h2>Motivation</h2>
+            <q>Every expert was once a beginner.</q>
+            <p>Start today, learn a little every day, and watch your skills grow.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SKILLORA. All rights reserved.</p>
+        <a href="contactus.html">Contact Us</a>
+    </footer>
+
+</body>
+</html>
